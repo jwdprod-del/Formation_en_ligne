@@ -1,0 +1,4 @@
+import './style.css'
+import Cookies from './cookies'
+export const metadata={title:{default:'Formation appels d’offres publics | Atelier des Marchés',template:'%s | Atelier des Marchés'},description:'Apprenez à repérer, analyser, chiffrer et déposer une offre pour un marché public.'}
+export default function Layout({children}){return <html lang="fr"><body><header><a href="/">Atelier des Marchés</a><nav><a href="/programme">Programme</a><a href="/ressources">Ressources</a><a href="/#tarifs">Tarifs</a><a href="/compte">Mon compte</a></nav></header><main>{children}</main><footer><a href="/confidentialite">Confidentialité</a><a href="/cookies">Cookies</a><a href="/cgv">CGV</a><a href="/mentions-legales">Mentions légales</a><button id="cookie-settings" type="button">Préférences cookies</button></footer><Cookies/></body></html>}
